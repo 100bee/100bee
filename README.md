@@ -4,7 +4,7 @@
 
 **[Portfolio ↗](https://100bee.github.io/)** &nbsp; · &nbsp; [Contact](#contact)
 
-> 🎄 **12월 한정** — [크리스마스 트리에 한마디 남기고 가기 ↗](https://100bee.github.io/christmas/)
+> 🎄 **12월 한정** — [크리스마스 트리 같이 장식하기 ↗](https://100bee.github.io/christmas/)
 
 ## About
 
