@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Jiseok Jung — Software Engineer. Cybersecurity, Web, Computer Vision, RAG." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg" />
+    <img src="./assets/profile-header.svg" width="100%" alt="Jiseok Jung — Software Engineer. Cybersecurity, Web, Computer Vision, RAG." />
+  </picture>
 </p>
 
 **[Portfolio ↗](https://100bee.github.io/)**
