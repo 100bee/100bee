@@ -11,6 +11,8 @@
 
 ## About
 
+*Software engineer interested in cybersecurity, web, computer vision, and RAG.*
+
 안녕하세요, **소프트웨어 엔지니어 정지석**입니다.<br/>
 문제를 이해하고 필요한 기술을 연결해, 실제로 사용할 수 있는 서비스를 만듭니다.
 
