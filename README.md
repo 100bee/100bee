@@ -7,7 +7,7 @@
 
 **[Portfolio ↗](https://100bee.github.io/)**
 
-> 🎄 [크리스마스 트리 같이 장식하기 ↗](https://100bee.github.io/christmas/)
+> 🎄 [크리스마스 트리 장식하기 ↗](https://100bee.github.io/christmas/)
 
 ## About
 
