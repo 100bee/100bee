@@ -7,8 +7,6 @@
 
 **[Portfolio ↗](https://100bee.github.io/)**
 
-> 🎄 [크리스마스 트리 장식하기 ↗](https://100bee.github.io/christmas/)
-
 ## About
 
 *Software engineer interested in cybersecurity, web, computer vision, and RAG.*
